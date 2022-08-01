@@ -36,5 +36,9 @@ Back in:
 ### publishers
 ![](https://github.com/BanoShamila/BookStore/blob/main/wiki_images/publishers.jpg)
 
- 
+ ### AdminLogin
+![](https://github.com/BanoShamila/BookStore/blob/main/wiki_images/adminlogin.jpg)
+
+### BookDescribtion
+the admin can edit, delete and add a new book.
 
