@@ -18,12 +18,10 @@ Operating system:
 Front in:
       PHP, HTML, CSS, JAVASCRIPT
 Back in:
-         My SQL
-............
+         My SQL.
 
-##  screenS(I/O layouts)
-Book Store
 
+##  screenS(I/O layouts) Book Store
 
 ### HomePage
 ![](https://github.com/BanoShamila/BookStore/blob/main/wiki_images/in_dex.jpg)
@@ -31,6 +29,8 @@ Book Store
 ### All Books
 
 ![](https://github.com/BanoShamila/BookStore/blob/main/wiki_images/books.jpg)
+
+### contact us
 
 
  
