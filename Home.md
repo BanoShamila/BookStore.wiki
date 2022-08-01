@@ -22,14 +22,15 @@ Back in:
 ............
 
 ##  screenS(I/O layouts)
-## Book Store
+Book Store
+
 
 ### HomePage
 ![](https://github.com/BanoShamila/BookStore/blob/main/wiki_images/in_dex.jpg)
 
 ### All Books
 
-https://github.com/BanoShamila/BookStore/blob/main/wiki_images/books.jpg
+![](https://github.com/BanoShamila/BookStore/blob/main/wiki_images/books.jpg)
 
 
  
