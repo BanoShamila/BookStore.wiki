@@ -39,10 +39,10 @@ The user can see all the books from each category  when they click on the books.
 Purpose
 Todays, having the hard of some books is not possible because of the high cost and also some books like technological books are not available in most of bookstores, then this system can provide books for users easily.
 
-Requirement Specifications 
-1.	Main Requirements
+## Requirement Specifications 
+### 1.	Main Requirements
 The Main Requirements include Visual Studio Code  to develop the web application, MySQL to design the database and  Firefox  as a main web browser to run the website.
-2.	Product Perspective 
+### 2.	Product Perspective 
 The online shopping system should be developed using client server architecture and will be compatible with Microsoft windows 10 operating system. front end of the system will be developed using PHP, HTML5,CSS, JavaScript, bootstrap the back and will be developed using MySQL.
 
 
